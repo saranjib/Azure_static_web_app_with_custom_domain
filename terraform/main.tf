@@ -2,7 +2,7 @@
 # Resource Group
 resource "azurerm_resource_group" "rg" {
   name     = "rg-custom-dns-project"
-  location = "East US 2"
+  location = "East US"
 }
 
 # Azure Public DNS Zone
@@ -25,7 +25,7 @@ resource "azurerm_dns_cname_record" "www" {
 resource "azurerm_static_web_app" "static_web_app" {
   name                = "custom-dns-static-app"
   resource_group_name = azurerm_resource_group.rg.name
-  location            = "East US 2"
+  location            = "East US"
 
   sku_tier = "Free"
   sku_size = "Free"
