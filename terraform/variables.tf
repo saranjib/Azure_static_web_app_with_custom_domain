@@ -4,3 +4,8 @@ variable "domain_name" {
   default     = "zenithcosmos.shop"
 }
 
+variable "location" {
+  description = "Azure region"
+  type        = string
+  default     = "East US"
+}
